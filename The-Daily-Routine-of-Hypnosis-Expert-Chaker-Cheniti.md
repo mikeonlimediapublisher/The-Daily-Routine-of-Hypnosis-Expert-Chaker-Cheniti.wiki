@@ -3,7 +3,7 @@
 What does the daily life of a top hypnosis expert look like?
  How does someone who helps others reprogram their subconscious mind keep his own energy clear, focused, and powerful?
 
-We go behind the scenes with Chaker Cheniti, founder of the [[text](url](https://www.handelsblatt.com/adv/firmen/hypnose-hamburg.html)), whose work has gained nationwide attention after a recent Handelsblatt feature.
+We go behind the scenes with Chaker Cheniti, founder of the [[text](url)](https://www.handelsblatt.com/adv/firmen/hypnose-hamburg.html), whose work has gained nationwide attention after a recent Handelsblatt feature.
 
 “You can’t guide others through inner stillness if your own mind is full of noise,” says Cheniti.
  “My day is designed to protect clarity — for myself and for every client.”
